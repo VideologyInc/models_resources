@@ -1,0 +1,18 @@
+{
+    "python.autoComplete.extraPaths": [
+        "${workspaceFolder}/sources/poky/bitbake/lib",
+        "${workspaceFolder}/sources/poky/meta/lib"
+    ],
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/sources/poky/bitbake/lib",
+        "${workspaceFolder}/sources/poky/meta/lib"
+    ],
+    "files.associations": {
+        ".config": "makefile",
+        "*defconfig": "Makefile",
+        "sw-description": "libconfig",
+        "defconfig": "makefile",
+        "*.conf": "bitbake",
+        "*.inc": "bitbake"
+    }
+}

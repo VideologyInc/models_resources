@@ -1,1 +1,1 @@
-# models_resources
+# Storage repo for AI models, zip downloads, etc
